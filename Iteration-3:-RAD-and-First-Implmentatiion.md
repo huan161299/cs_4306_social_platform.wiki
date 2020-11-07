@@ -64,17 +64,17 @@
 
          1. Use case model
 
-           [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
+           [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20case.svg|alt=UML%20case]]
 
          2. Object model
 
-           [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
+           [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
          3. Dynamic model
 
            - Since all activites in the platform model is easy-to-understand, only a Voice Activity Dynamic Model will be provided.
 
-         [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
+         [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 
          4. User interface—navigational paths and screen mock-ups (not finish yet)
 

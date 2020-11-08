@@ -7,7 +7,7 @@
 
       2. Scope of the system:
      
-         * This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
+         - This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
 
       3. Objectives and success criteria of the project:
     

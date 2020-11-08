@@ -11,11 +11,11 @@
 
       3. Objectives and success criteria of the project:
     
-         * The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
+         * The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them.
 
 2. Current system:
 
-         * Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
+         - Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.
 
 3. Proposed system:
 

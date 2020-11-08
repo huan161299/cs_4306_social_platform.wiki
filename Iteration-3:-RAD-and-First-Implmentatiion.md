@@ -96,8 +96,8 @@
 
 4. Glossary:
 
-         * IPAddress: Internet Protocal Address
+      - IPAddress: Internet Protocal Address
 
 ## First Implementation
 
-         * A demo web-app has been deployed onto Firebase! The authentication and Text Channel function has been deployed!
+      - A demo web-app has been deployed onto Firebase! The authentication and Text Channel function has been deployed!

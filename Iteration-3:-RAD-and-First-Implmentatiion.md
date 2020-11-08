@@ -3,25 +3,25 @@
 
       1. Purpose of the system
     
-      The purpose of this system is to give students who are isolated during this pandemic, a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups
+        - The purpose of this system is to give students who are isolated during this pandemic a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups
 
       2. Scope of the system
      
-     This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
+        - This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
 
       3. Objectives and success criteria of the project
     
-    The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
+        - The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
 
 2. Current system
      
-   Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
+        - Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
 
 3. Proposed system
 
       1. Overview
       
-      The system we will have in place starts with a web server, which is used for storing user information, message history, current user status, etc. For client video and audio calling, WebRTC is a great tool to use and is implemented in our system. The prediction algorithm will be written in C++, as it allows for the use of the user's information they provide to be better matched with those that suit them. 
+        - This Social Platform web - app will allow the user to texting and calling each other.
 
       2. Functional requirements
          - This system will:
@@ -34,23 +34,23 @@
 
          1. Usability
          
-              - The system will be easy to set up, user friendly, as there is not much to set up. 
+              - It will be use mainly on website, using native - react - app.
 
          2. Reliability
 
-              - As the system is built around a web server, it is prone to being inactive, but this should rarely occur. 
+              - As the system is built around a web server, it will be online all the time. Authentication is based on the user's email and password.
 
          3. Performance
 
-              - Transitions between different menus or chats should be smooth and seamless
+              - Javascript and CSS design will handle the smoothe User Interface.
 
          4. Supportability
 
-              - The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
+              - The system will be able to support most personal computers and run at ease, as this system runs in a web browser. 
 
          5. Implementation
 
-              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the webserver, and HTML, CSS, and PHP for all other operations.
+              - The web - app will be deployed as a native - react - app. It will be hosting on Firebase. This project include the use of Javascript, CSS, HTML, and C++.
 
          6. Interface
 
@@ -100,5 +100,4 @@
 
 ## First Implementation
 
-- As for the current, the mock UI display of the social platform has been created using CSS language.
-- The Project will use the HTML file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/index.html]]) and SCSS file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/styles/main.scss]]) to display the UI of the User.
+- A demo web-app has been deployed onto Firebase! The authentication and Text Channel function has been deployed!

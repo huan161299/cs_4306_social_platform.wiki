@@ -100,4 +100,4 @@
 
 ## First Implementation
 
-      - A demo web-app has been deployed onto Firebase! The authentication and Text Channel function has been deployed!
+- A demo web-app has been deployed onto Firebase! The authentication and Text Channel function has been deployed!

@@ -26,7 +26,7 @@
 
      3. Hardware/software mapping
 
-        - A UML Deployment Diagram to depict what software components are deployed on what kind of hardware components.
+        [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Deployment%20Diagram.svg|alt=UML%20Deployment%20Diagram]]
 
      4. Persistent data management
 

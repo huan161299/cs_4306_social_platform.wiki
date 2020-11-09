@@ -4,13 +4,11 @@
 
      1. Purpose of the system
 
-     2. Design goals
+        - The purpose of this system is to give students who are isolated during this pandemic a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups.
 
-     3. Definitions, acronyms, and abbreviations
+     2. Overview
 
-     4. References
-
-     5. Overview
+        - 
 
 2. Current software architecture
 
@@ -43,7 +41,6 @@
      7. Boundary conditions
 
         - List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
-
 
 4. Subsystem services
 

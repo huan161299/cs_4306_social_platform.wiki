@@ -3,7 +3,7 @@
 
 
 ### Team info
-Members: Sevin Hawkins, Cong Huan Tran
+Members: Sevin Hawkins, Huan Tran
 
 Team Name: Six Feet Please!
 

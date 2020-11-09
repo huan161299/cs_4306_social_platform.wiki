@@ -1,1 +1,1 @@
-Welcome to the cs_4306_social_platform wiki!
+Welcome to the CS 4306 Social Platform Wiki!

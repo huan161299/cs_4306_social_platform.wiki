@@ -4,20 +4,22 @@
 
      1. Purpose of the system
 
-        - The purpose of this system is to give students who are isolated during this pandemic a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups.
+        - The purpose of this system is to give students in the same school - university a chance to connect to each other through a private social platform, allowing more chances for student to make friends and engage in school's activities or events.
 
      2. Overview
 
-        - 
+        - As there are many social platform already developed (Facebook, Twitter, Instagram, Snapchat, etc...). We thrive to replicate a Social Platform that is exclusively for the student, allow more connection between people in the same university using the suggestion algorithm.
 
 2. Current software architecture
 
-     - Explain the existing system (if you do not have, skip).
+     - The current software architechture of this Project is the Discord Platform, of which we will implimented it further to suit the needs of a Academic - Educational enviroment (for schools).
 
 3. Proposed software architecture
 
      1. Overview
 
+        - Of the current, we have manage to create the basic Authentication System, storing User ID, and impliment the Texting Channel using the Firebase Server. It has been made possible with Javascript and CSS, along with the react - native - app open source project. We are expecting to create a new User Interface for Personal Profile, Friend List, and make the Voice Channel function possible.
+ 
      2. Subsystem decomposition
 
         - A UML Package Diagram to depict the packages or subsystems in your system.

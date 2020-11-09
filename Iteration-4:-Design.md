@@ -30,26 +30,26 @@
 
      4. Persistent data management
 
-        - A database model such as Entity-Relationship Diagram (video) or a NoSQL data model.
+        - As of the current, we are using the Firebase server database (Online) to handle the whole app - database. So no Database Model will be provided.
 
      5. Access control and security
 
-        - Access matrix, which users access which parts of the software.
+        - User can access and manage their: User information (provided in the Profile page), their Credentials (their login method). That should be all what the User's information should provided to the Social Platform website application, and the app will not use or share those information to any third - party.
 
      6. Global software control
 
-        - Describe how the global software control is implemented. In particular, this section should describe how requests are initiated and how subsystems synchronize. This section should list and address synchronization and concurrency issues.
+        - The whole Social Platform website application will be developed in the local machine. The build project will be deployed and run completely on Firebase Server. Since it is already deployed online, the whole application will sync itself on the server database.
 
      7. Boundary conditions
 
-        - List and describe the boundary conditions: startup, shutdown, and error behavior of the system.
+        - As of the current, the website application will not be able to maintain a large number of active users at the same time. No further boundary has been detected.
 
 4. Subsystem services
 
-   - UML Class Diagram for each subsystem in 3.ii
+   - Since we do not have enough time to address the exact function for each subsystem, an Object Model will be provided instead to give an insight of how the subsystem communication with each other (From Iteration 3) -- will be implimented later.
 
-- Glossary
+        [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
-Appendix. Project Plan
+- Appendix. Project Plan
 
-Project tasks (product backlog) and time needed to implement with a deadline.
+     - Will update further as we are planning on the next development steps. We are expecting to finish the Voice Channel function, as well as the improvement on the User Interface at the end of next week (November 15th, 2020).

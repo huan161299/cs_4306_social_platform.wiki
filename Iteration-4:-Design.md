@@ -22,7 +22,7 @@
  
      2. Subsystem decomposition
 
-        - A UML Package Diagram to depict the packages or subsystems in your system.
+        [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Package%20Diagram.svg|alt=UML%20Package%20Diagram]]
 
      3. Hardware/software mapping
 

@@ -8,7 +8,7 @@ Members: Huan Tran, Sevin Hawkins
 Team Name: Six Feet Please!
 
 ### Vision Statement
-Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best under the supervising of the ASU Commettee.
+Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best under the supervising of the College Commettee.
 
 ### Features
 - Allow the user to create a profile, which allows for further customization, such as an avatar, a personal bio, and likes and interests to be displayed. 

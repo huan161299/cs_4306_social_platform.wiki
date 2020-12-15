@@ -42,15 +42,15 @@ See the section about [deployment](https://facebook.github.io/create-react-app/d
 
 The developer must have authentication on Firebase server in order to deploy the website application onto Firebase.
 
-### 'npm i firebase'
+### `npm i firebase`
 
 Install the necessary component to deploy the project onto Firebase.
 
-### 'firebase init'
+### `firebase init`
 
 Setup the project hosting setting before deploying.
 
-### 'firebase deploy'
+### `firebase deploy`
 
 Deploy the build version of the project onto Firebase!
 

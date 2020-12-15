@@ -16,7 +16,7 @@ Angelo State University, TX.
 ### Wiki Links
 * [RAD](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-3:-RAD-and-First-Implementation) (Iteration 3).
 * [RDD](https://github.com/huan161299/cs_4306_social_platform/wiki/Iteration-4:-Design) (Iteration 4).
-* Installation.
+* [Installation](https://github.com/huan161299/cs_4306_social_platform/wiki/Installation).
 * User Manual.
 
 

@@ -12,7 +12,7 @@
 
 2. Current software architecture
 
-        - The current software architechture of this demo is the Discord Platform, of which we will implimented it further to suit the needs of a Academic - Educational enviroment (for schools).
+     - The current software architechture of this demo is the Discord Platform, of which we will implimented it further to be more user friendly.
 
 3. Proposed software architecture
 
@@ -44,10 +44,6 @@
 
         - As of the current, the website application will not be able to maintain a large number of active users at the same time. No further out of bound has been detected.
 
-4. Subsystem services
-
-        [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Object.svg|alt=UML%20Object]]
-
 - Appendix. Project Plan
 
-     - Will update further as we are planning on the next development steps. We are expecting to finish the Voice Channel function, as well as the improvement on the User Interface at the end of next week (November 15th, 2020).
+     - We will be continued to impliment the Email Password Login method, as well as working on the User Personal Page.

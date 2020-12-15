@@ -12,7 +12,7 @@ This project require [Node.js](https://nodejs.org/en/).
 
 Install the necessary react-app package.
 
-## Running Script
+## Running Script:
 
 In the project directory, you can run:
 

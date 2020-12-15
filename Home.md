@@ -4,10 +4,14 @@
 * This is a demo version - website based application made by React Native and Redux. The project is coded in Javascript, CSS and HTML with the use of Firebase for hosting.
 
 ### Team member
-* Huan Tran
-* Sevin Hawkins
+* Huan Tran (ID: 81383734).
+* Sevin Hawkins.
 
 Team Name: Six Feet Please!
+
+CS 4306 - Professor Erdoğan Doğdu.
+
+Angelo State University, TX.
 
 ### Wiki Links
 * [RAD](https://github.com/edogdu/software-engineering-2020/wiki/Iteration-3:-RAD-and-First-Implementation) (Iteration 3).

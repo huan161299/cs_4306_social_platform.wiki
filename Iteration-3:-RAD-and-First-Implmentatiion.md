@@ -72,7 +72,7 @@
 
          3. Dynamic model:
 
-           * Since all activites in the platform model is easy-to-understand, only a Voice Activity Dynamic Model will be provided.
+[[https://github.com/huan161299/cs_4306_social_platform/blob/master/Overall%20Dynamic%20Model.svg|alt=Overall%20Dynamic%20Mode]]
          [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 
          4. User interface—navigational paths and screen mock-ups:

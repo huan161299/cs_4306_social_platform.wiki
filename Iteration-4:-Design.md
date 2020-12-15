@@ -8,11 +8,11 @@
 
      2. Overview
 
-        - As there are many social platform already developed (Facebook, Twitter, Instagram, Snapchat, etc...). We thrive to replicate a Social Platform that is exclusively for the student, allow more connection between people in the same university using the suggestion algorithm.
+        - As there are many social platform already developed (Facebook, Twitter and Discord). We thrive to create a Social Platform that is exclusively for the student, allow more connection between people in the same university using the suggestion algorithm.
 
 2. Current software architecture
 
-     - The current software architechture of this Project is the Discord Platform, of which we will implimented it further to suit the needs of a Academic - Educational enviroment (for schools).
+        - The current software architechture of this demo is the Discord Platform, of which we will implimented it further to suit the needs of a Academic - Educational enviroment (for schools).
 
 3. Proposed software architecture
 
@@ -30,23 +30,21 @@
 
      4. Persistent data management
 
-        - As of the current, we are using the Firebase server database (Online) to handle the whole app - database. So no Database Model will be provided.
+        - We are using the Firebase server database (Online) to handle the whole app - database. As of the current, there are two types of main storage on Firebase: User's Credential and Text Channel Data (including Channel ID [Channel Name, Channel Message]).
 
      5. Access control and security
 
-        - User can access and manage their: User information (provided in the Profile page), their Credentials (their login method). That should be all what the User's information should provided to the Social Platform website application, and the app will not use or share those information to any third - party.
+        - In the future, user can access and manage their: User Information (shown in the Profile page) and their Credentials (their login method on Firebase). Only the authorize administrator - the client - of this Project can access directly to those information apart from the User.
 
      6. Global software control
 
-        - The whole Social Platform website application will be developed in the local machine. The build project will be deployed and run completely on Firebase Server. Since it is already deployed online, the whole application will sync itself on the server database.
+        - The whole Social Platform website application will be developed in the localhost (local machine). The build project will then be deployed and on Firebase Server. Since it is already deployed online, the whole application will communicate itself with the server database.
 
      7. Boundary conditions
 
-        - As of the current, the website application will not be able to maintain a large number of active users at the same time. No further boundary has been detected.
+        - As of the current, the website application will not be able to maintain a large number of active users at the same time. No further out of bound has been detected.
 
 4. Subsystem services
-
-   - Since we do not have enough time to address the exact function for each subsystem, an Object Model will be provided instead to give an insight of how the subsystem communication with each other (From Iteration 3) -- will be implimented later.
 
         [[https://github.com/huan161299/cs_4306_social_platform/blob/master/UML%20Object.svg|alt=UML%20Object]]
 

@@ -42,6 +42,6 @@
 
 ### Logout
 
-* Click on the Icon next to your User's Avatar in order to logout.
+* Click on the Icon next to your User's Avatar in order to logout. This will bring you back to the login page.
 
     [[https://cdn.discordapp.com/attachments/502550760521728011/788554296072863753/unknown.png|alt=unknown]]

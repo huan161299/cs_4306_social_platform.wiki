@@ -4,7 +4,7 @@
 * This is a demo version - website based application made by React Native and Redux. The project is coded in Javascript, CSS and HTML with the use of Firebase for hosting.
 
 ### Team member:
-* Huan Tran (Student ID: 81383734).
+* Huan Tran.
 * Sevin Hawkins.
 
 Team Name: Six Feet Please!

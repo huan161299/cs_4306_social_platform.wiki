@@ -88,7 +88,3 @@
       - IPAddress: Internet Protocal Address
       - User Interface: the means by which the user and a computer system interact, in particular the use of input devices and software.
       - React Native: is an open-source mobile application framework created by Facebook, Inc. It can be used to develop applications for Android, Android TV, iOS, macOS, tvOS, Web, Windows and UWP.
-
-## First Implementation
-
-- A demo version of the Social Platform has been deployed onto Firebase! It is currently supported Authentication using Google Account. The user can create a Text Channel, chatting and seeing other users' message in the platform. 

@@ -34,7 +34,7 @@
 
          1. Usability:
          
-              * It will be hosted at [https://cs-4306-social-platform.web.app/](https://cs-4306-social-platform.web.app/) using Firebase.
+              * It will be hosted at [https://cs-4306-social-platform.web.app/](https://cs-4306-social-platform.web.app/) using Firebase (the hosting server is currently offline right now).
 
          2. Reliability:
 

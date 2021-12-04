@@ -1,5 +1,3 @@
-* Follow this link to the Social Platform: https://cs-4306-social-platform.web.app/
-
 ### Login
 
 * Click the login button to login onto the website:
